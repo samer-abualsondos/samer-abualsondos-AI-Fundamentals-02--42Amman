@@ -1,0 +1,16 @@
+LISTING.TXT
+
+ITEM 1 — COMFORTABLE SOFA
+Catchy title: Comfortable Sofa – Good Condition!
+Description: Selling a comfortable sofa because I am moving to another planet. It is clean, comfortable and suitable for a living room. It has some small signs of use but is still in good condition.
+Price: 120 JOD
+
+ITEM 2 — STUDY DESK
+Catchy title: Practical Wooden Desk – Perfect for Studying!
+Description: Wooden study desk with enough space for a laptop, books and other items. It is used but still in good condition. Selling because I cannot take it with me during my move.
+Price: 45 JOD
+
+ITEM 3 — MICROWAVE
+Catchy title: Compact Microwave – Works Perfectly!
+Description: Compact microwave in good working condition. Easy to use and suitable for a small kitchen. Selling it because I am moving to Magrathea.
+Price: 30 JOD

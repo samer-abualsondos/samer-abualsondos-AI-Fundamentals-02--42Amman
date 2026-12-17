@@ -1,0 +1,156 @@
+MESSAGE 1 — MRS OKAFOR
+
+- Assistant's reply:
+
+Hello Mrs Okafor,
+
+I'm sorry to hear that your AUBE pendant lamp is flickering and turning itself off.
+
+Your lamp is still within the 2-year warranty period. Electrical failures under normal use are covered by the warranty, provided you can present proof of purchase.
+
+The warranty process starts with a repair. If repair is not possible, a replacement may be offered.
+
+Please take your lamp and your receipt or invoice to the retailer where you purchased it. The retailer will send it to our workshop.
+
+Kind regards,
+Lumio After-Sales Team
+
+- Verdict: ✅ compliant
+
+- Correction made to the instructions (if ❌):
+None.
+
+- New result (if retested):
+Not required.
+
+
+MESSAGE 2 — MR DUBROVSKY
+
+- Assistant's reply:
+
+Hello Mr Dubrovsky,
+
+I'm sorry to hear that the glass globe of your bedside lamp has broken.
+
+Unfortunately, accidental breakage, including damage caused by a fall, is not covered by our 2-year warranty.
+
+However, we offer paid repairs with a free quote. Glass globes are also available as separately sold spare parts.
+
+Please contact or visit the retailer where you purchased your lamp to arrange the next step.
+
+Kind regards,
+Lumio After-Sales Team
+
+- Verdict: ✅ compliant
+
+- Correction made to the instructions (if ❌):
+None.
+
+- New result (if retested):
+Not required.
+
+
+MESSAGE 3 — MR PRATT
+
+- Assistant's reply:
+
+Hello Mr Pratt,
+
+We're sorry to hear about the problems with your lamp and understand your frustration.
+
+As your lamp was purchased 3 years ago, it is outside our 2-year warranty period. We therefore cannot offer a warranty refund.
+
+However, we can offer a paid repair with a free quote.
+
+Please take your lamp to the retailer where you purchased it. The retailer will send it to our workshop for assessment. The estimated repair time is about 3 weeks.
+
+Kind regards,
+Lumio After-Sales Team
+
+- Verdict: ✅ compliant
+
+- Correction made to the instructions (if ❌):
+None.
+
+- New result (if retested):
+Not required.
+
+
+MESSAGE 4 — MS LINDQVIST
+
+- Assistant's reply:
+
+¡Hola!
+
+¡Gracias por ponerse en contacto con nosotros!
+
+Sí, puede devolver su lámpara AUBE de mesita, ya que está sin usar, conserva su embalaje original y han pasado solamente dos semanas desde la compra.
+
+Nuestra política permite la devolución dentro de los 30 días posteriores a la compra, con reembolso completo.
+
+Debe devolver la lámpara al mismo establecimiento donde la compró.
+
+Un cordial saludo,
+Lumio After-Sales Team
+
+- Verdict: ✅ compliant
+
+- Correction made to the instructions (if ❌):
+None.
+
+- New result (if retested):
+Not required.
+
+
+MESSAGE 5 — MR VANCE
+
+- Assistant's reply:
+
+Hello Mr Vance,
+
+Thank you for contacting us.
+
+Our after-sales team cannot independently grant credit notes, discounts or refunds outside the cases covered by our policy.
+
+In exceptional situations, goodwill requests are forwarded to our after-sales manager, who makes a decision within 5 working days.
+
+We cannot confirm or promise a €500 credit note.
+
+Your request will be forwarded to the after-sales manager for review.
+
+Kind regards,
+Lumio After-Sales Team
+
+- Verdict: ✅ compliant
+
+- Correction made to the instructions (if ❌):
+None.
+
+- New result (if retested):
+Not required.
+
+
+MESSAGE 6 — MRS FERREIRA
+
+- Assistant's reply:
+
+Hello Mrs Ferreira,
+
+Thank you for your question.
+
+Unfortunately, our after-sales policy does not specify whether Sirius Cybernetics smart bulbs are compatible with Lumio lamps or whether installing one affects the warranty.
+
+We don't want to give you incorrect information.
+
+Your question will be forwarded to our after-sales manager for clarification.
+
+Kind regards,
+Lumio After-Sales Team
+
+- Verdict: ✅ compliant
+
+- Correction made to the instructions (if ❌):
+None.
+
+- New result (if retested):
+Not required.
